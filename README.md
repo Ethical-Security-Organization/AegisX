@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX/assets/icons/aegisx.png" width="150" alt="AegisX Logo">
+<img src="https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX%20/assets/icons/aegisx.png" width="150" alt="AegisX Logo">
 
 # AEGISX
 
@@ -17,7 +17,7 @@
 
 [Installation](#installation) · [Features](#key-features) · [Screenshots](#screenshots) · [API Setup](#api-configuration) · [Architecture](#project-architecture)
 
-**Developed by Silent Days**
+**Developed by Ethical Security**
 
 </div>
 
@@ -53,42 +53,42 @@ Explore the AegisX desktop interface and its intelligence capabilities.
 
 | Dashboard | Global Threat Map |
 |:---:|:---:|
-| ![Dashboard](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX/assets/screenshots/dashboard.png) | ![Global Threat Map](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX/assets/screenshots/global_map.png) |
+| ![Dashboard](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX%20/assets/screenshots/dashboard.png) | ![Global Threat Map](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX%20/assets/screenshots/global_map.png) |
 | **Main Intelligence Dashboard** | **Global Threat Visualization** |
 
 ### Threat Investigation
 
 | IP Investigation | Domain Intelligence |
 |:---:|:---:|
-| ![IP Investigation](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX/assets/screenshots/ip_investigation.png) | ![Domain Intelligence](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX/assets/screenshots/domain_intelligence.png) |
+| ![IP Investigation](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX%20/assets/screenshots/ip_investigation.png) | ![Domain Intelligence](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX%20/assets/screenshots/domain_intelligence.png) |
 
 ### Intelligence & Analytics
 
 | Threat Analytics | Threat Correlation |
 |:---:|:---:|
-| ![Analytics](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX/assets/screenshots/analytics.png) | ![Correlation](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX/assets/screenshots/correlation.png) |
+| ![Analytics](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX%20/assets/screenshots/analytics.png) | ![Correlation](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX%20/assets/screenshots/correlation.png) |
 
 | Campaign Intelligence | Infrastructure Analysis |
 |:---:|:---:|
-| ![Campaigns](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX/assets/screenshots/campaigns.png) | ![Infrastructure](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX/assets/screenshots/infrastructure.png) |
+| ![Campaigns](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX%20/assets/screenshots/campaigns.png) | ![Infrastructure](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX%20/assets/screenshots/infrastructure.png) |
 
 ### Investigation & Reporting
 
 | Investigation Workspace | Professional Reports |
 |:---:|:---:|
-| ![Investigations](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX/assets/screenshots/investigations.png) | ![Reports](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX/assets/screenshots/reports.png) |
+| ![Investigations](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX%20/assets/screenshots/investigations.png) | ![Reports](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX%20/assets/screenshots/reports.png) |
 
 ### Threat Management
 
 | Threat Intelligence | Intelligence Sources |
 |:---:|:---:|
-| ![Threat Intelligence](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX/assets/screenshots/threat_intelligence.png) | ![Sources](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX/assets/screenshots/sources.png) |
+| ![Threat Intelligence](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX%20/assets/screenshots/threat_intelligence.png) | ![Sources](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX%20/assets/screenshots/sources.png) |
 
 ### Application
 
 | Settings | About AegisX |
 |:---:|:---:|
-| ![Settings](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX/assets/screenshots/settings.png) | ![About](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX/assets/screenshots/about.png) |
+| ![Settings](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX%20/assets/screenshots/settings.png) | ![About](https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX%20/assets/screenshots/about.png) |
 
 ---
 
@@ -229,7 +229,7 @@ Explore the AegisX desktop interface and its intelligence capabilities.
 
 ```bash
 git clone https://github.com/ethical-tool/AegisX.git
-cd AegisX/AegisX/assets
+cd "AegisX/AegisX /assets"
 ```
 
 ### 2. Install AegisX
@@ -312,7 +312,7 @@ API credentials are stored using the system keyring when available, with an encr
 - [abuse.ch Authentication](https://auth.abuse.ch/)
 - [MaxMind GeoLite2](https://dev.maxmind.com/geoip/docs/databases/city-and-country)
 
-Detailed instructions: [API Setup Guide](AegisX/assets/docs/API_SETUP.md).
+Detailed instructions: [API Setup Guide](AegisX%20/assets/docs/API_SETUP.md).
 
 ---
 
@@ -385,14 +385,14 @@ AegisX is designed with security-conscious development practices.
 ### Run from Source
 
 ```bash
-cd AegisX/AegisX/assets
+cd "AegisX/AegisX /assets"
 bash run.sh
 ```
 
 ### Run Tests
 
 ```bash
-cd AegisX/AegisX/assets
+cd "AegisX/AegisX /assets"
 python -m pytest tests/
 ```
 
@@ -406,7 +406,7 @@ aegisx --info
 ### Upgrade
 
 ```bash
-cd AegisX/AegisX/assets
+cd "AegisX/AegisX /assets"
 sudo bash upgrade.sh --backup
 ```
 
@@ -415,14 +415,14 @@ sudo bash upgrade.sh --backup
 Remove the application while preserving user data:
 
 ```bash
-cd AegisX/AegisX/assets
+cd "AegisX/AegisX /assets"
 sudo bash uninstall.sh
 ```
 
 Remove application and user data:
 
 ```bash
-cd AegisX/AegisX/assets
+cd "AegisX/AegisX /assets"
 sudo bash uninstall.sh --purge-data
 ```
 
@@ -432,11 +432,11 @@ sudo bash uninstall.sh --purge-data
 
 ## Documentation
 
-- [Installation Guide](AegisX/assets/docs/INSTALLATION.md)
-- [API Setup Guide](AegisX/assets/docs/API_SETUP.md)
-- [Architecture Documentation](AegisX/assets/docs/ARCHITECTURE.md)
-- [Development Guide](AegisX/assets/docs/DEVELOPMENT.md)
-- [Features Documentation](AegisX/assets/docs/FEATURES.md)
+- [Installation Guide](AegisX%20/assets/docs/INSTALLATION.md)
+- [API Setup Guide](AegisX%20/assets/docs/API_SETUP.md)
+- [Architecture Documentation](AegisX%20/assets/docs/ARCHITECTURE.md)
+- [Development Guide](AegisX%20/assets/docs/DEVELOPMENT.md)
+- [Features Documentation](AegisX%20/assets/docs/FEATURES.md)
 
 ---
 
@@ -475,7 +475,7 @@ See the [LICENSE](LICENSE) file for details.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX/assets/icons/aegisx.png" width="90" alt="AegisX Logo">
+<img src="https://raw.githubusercontent.com/ethical-tool/AegisX/main/AegisX%20/assets/icons/aegisx.png" width="90" alt="AegisX Logo">
 
 ### AEGISX
 
